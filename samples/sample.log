@@ -1,0 +1,18 @@
+2024-01-15 10:00:12 [INFO] Server started on port 8080
+2024-01-15 10:00:45 [DEBUG] Configuration loaded from /etc/app/config.yaml
+2024-01-15 10:01:03 [INFO] Connected to database at 1.1.1.100:5432
+2024-01-15 10:05:22 [WARN] Memory usage above 80%: 82% used
+2024-01-15 10:07:44 [ERROR] Connection refused to redis://localhost:6379
+2024-01-15 10:07:45 [ERROR] Connection refused to redis://localhost:6379
+2024-01-15 10:08:01 [ERROR] Failed to acquire lock: timeout after 5000ms
+2024-01-15 10:12:33 [WARN] Request took 2340ms above threshold 2000ms
+2024-01-15 10:15:17 [ERROR] Connection refused to redis://localhost:6379
+2024-01-15 10:17:09 [INFO] Reconnection attempt succeeded
+2024-01-15 11:00:00 [ERROR] Disk space below threshold: remaining on /dev/sda1
+2024-01-15 11:03:44 [ERROR] Failed to acquire lock: timeout after 5000ms
+2024-01-15 11:21:59 [WARN] CPU spike detected
+2024-01-15 11:45:02 [ERROR] Unhandled exception in worker thread: NullPointerException
+2024-01-15 11:45:03 [ERROR] Unhandled exception in worker thread: NullPointerException
+2024-01-15 12:00:01 [INFO] Daily backup started
+2024-01-15 12:45:19 [INFO] Daily backup completed successfully
+just a plain message with no level

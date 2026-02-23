@@ -1,0 +1,12 @@
+# Rust build output
+/target/
+
+# Cargo lock is kept for binaries (remove this line for libraries)
+# Cargo.lock
+
+# Generated export files
+*.json
+*.csv
+
+# macOS metadata
+.DS_Store
